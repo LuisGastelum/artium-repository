@@ -1,0 +1,60 @@
+/* Marquee */
+.marquee {
+    overflow: hidden; /* Oculta el texto que sale del contenedor */
+    white-space: nowrap; /* Evita que el texto se envuelva */
+}
+
+.wrapper {
+    display: inline-flex; /* Permite que la animación se aplique correctamente */
+    width: fit-content;
+    padding-left: 100%; /* Comienza oculto */
+    animation: scroll 20s linear infinite; /* 15s es el tiempo de la animación */
+    gap: 5rem;
+    align-items: center;
+}
+.wrapper img:hover {
+    transform: scale(1.05); /* Pequeño efecto al pasar el ratón */
+}
+@keyframes scroll {
+    0% {
+        transform: translateX(0); /* Posición inicial */
+    }
+    100% {
+        transform: translateX(-225%); /* Mueve el contenido 100% a la izquierda */
+    }
+}
+
+/*Parallax*/
+.parallax-1 {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    background: url(
+    'https://media.istockphoto.com/id/506393198/photo/great-wall-of-china.jpg?s=612x612&w=0&k=20&c=cJti-RrdUUkLX_zgzi6KgPbgApHoxJtMJSvlRUYqOzg=');
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+
+/* Styling the title of first parallax */
+
+/* Styling the second parallax's
+height, width and background color */
+.parallax-2 {
+    width: 100%;
+    height: 700px;
+    background: url(
+    'https://media.istockphoto.com/id/506393198/photo/great-wall-of-china.jpg?s=612x612&w=0&k=20&c=cJti-RrdUUkLX_zgzi6KgPbgApHoxJtMJSvlRUYqOzg=');
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+
+/* Styling the content or paragraph */
+.para-1 {
+    padding: 25rem;
+}
+
+/* Styling the content or paragraph */
+.para-2 {
+    text-align: center;
+    padding: 25rem;
+}

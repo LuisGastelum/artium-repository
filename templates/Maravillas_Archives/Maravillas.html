@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html data-theme="caramellate" lang="es" xmlns="http://www.w3.org/1999/html">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>7 Maravillas del Mundo</title>
+        <!-- daisyui & tailwind-->
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <!-- Confetti -->
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+        <!-- Themes -->
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="Parallax_and_Extras.css">
+    </head>
+<body>
+    <!-- NAVBAR-->
+    <nav class="navbar shadow-md">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+                    </svg>
+                </div>
+                <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                    <li><a>Homepage</a></li>
+                    <li><a>Sugerencias</a></li>
+                    <li><a>About us</a></li>
+                </ul>
+            </div>
+                <input type="checkbox" value="luxury" class="toggle theme-controller" />
+            <div>
+                <label class="swap">
+                    <!-- this hidden checkbox controls the state -->
+                    <input type="checkbox" id="sound-toggle" />
+
+                    <!-- volume on icon -->
+                    <svg
+                            class="swap-on fill-current"
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="48"
+                            height="48"
+                            viewBox="0 0 24 24">
+                        <path
+                                d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+                    </svg>
+
+                    <!-- volume off icon -->
+                    <svg
+                            class="swap-off fill-current"
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="48"
+                            height="48"
+                            viewBox="0 0 24 24">
+                        <path
+                                d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+                    </svg>
+                </label>
+            </div>
+        </div>
+        <div class="navbar-center">
+            <a class="btn btn-soft btn-error text-xl">Artium</a>
+        </div>
+        <div class="navbar-end"></div>
+    </nav>
+    <!-- Expo content -->
+    <main>
+    <div class="flex justify-around w-full sm:flex-col flex-row text-2xl">
+    <div class="divider md:divider-horizontal lg:divider-horizontal"></div>
+    <div class="flex flex-col mt-1 contrast-110 bg-[url(https://tuproyectoya.com/wp-content/uploads/2021/01/Las-7-Maravillas-del-Mundo-Construidas-por-el-Hombre-Modernas.jpg)] w-full h-100 place-content-center text-center">
+        <p class="underline decoration-wavy decoration-3  h-10 max-mr-110 min-mr-10 min-ml-10 text-base-300 bg-base-content/50">7 maravillas del mundo moderno</p></div>
+    <div class="flex flex-col ml-20 mr-20">
+    <section class="mt-20 mb-20">
+    <p class="">En la historia de la humanidad, la arquitectura y escultura han sido disciplinas amadas, practicadas y respatadas
+        por muchos, tanto asi que en multitud de culturas se practican de diversas formas y forman parte de la cultura he historia de
+        aquellos pueblos que las construyen.<br><br>
+    A lo largo del tiempo estas prácticas han llevado a la construcción de ciertos monumentos tanto religiosos como de vivienda,
+        entretenimiento y defensa que han permanecido fisicamente como en leyendas a traves de miles de años.<br><br>
+    En esta exposición viajaremos por los monumentos "modernos" que se ganaron el titulo a través de los siglos de ser llamados...
+        <br>
+    </p>
+    </section >
+        <!-- Cambiar Imagenes en la Marquesina-->
+        <div class="marquee-container mb-100">
+            <h1 class="text-center text-3xl font-bold mb-6 text-gray-800">"LAS 7 MARAVILLAS DEL MUNDO".</h1>
+            <div class="marquee">
+                <div class="wrapper">
+                    <!-- Conjunto 1 de Imágenes (Asegúrate de usar tus propias URLs) -->
+                    <img class="w-50 h-50" src="ico_chichen.png" alt="Chichen Itza">
+                    <img class="w-50 h-50" src="ico_Coliseo.png" alt="Coliseo Romano" >
+                    <img class="w-50 h-50" src="ico_cristo.png" alt="Cristo Redentor" >
+                    <img class="w-50 h-50" src="ico_muralla.png" alt="Gran Muralla China" >
+                    <img class="w-50 h-50" src="ico_Petra.png" alt="Petra" >
+                    <img class="w-50 h-50" src="ico_taj.png" alt="Taj Mahal" >
+                    <!--<img src="icon_taj.png" alt="" >-->
+                    <img class="w-50 h-50" src="ico_pichu.png" alt="Machu Picchu">
+
+
+                    <!-- Conjunto 2 de Imágenes (Duplicado para crear el efecto de bucle infinito) -->
+                    <img class="w-50 h-50" src="ico_chichen.png" alt="Chichen Itza Copia">
+                    <img class="w-50 h-50" src="ico_Coliseo.png" alt="Coliseo Romano Copia" >
+                    <img class="w-50 h-50" src="ico_cristo.png" alt="Cristo Redentor Copia" >
+                    <img class="w-50 h-50" src="ico_muralla.png" alt="Gran Muralla China Copia" >
+                    <img class="w-50 h-50" src="ico_Petra.png" alt="Petra Copia" >
+                    <img class="w-50 h-50" src="ico_taj.png" alt="Taj Mahal Copia" >
+                    <!--<img src="icon_Petra.png" alt="" >-->
+                    <img class="w-50 h-50" src="ico_pichu.png" alt="Machu Picchu Copia" >
+                </div>
+            </div>
+        </div>
+    <!--Chichen Itza-->
+    <section class="mb-100">
+    <p class="text-center text-5xl sm:text-8xl font-extrabold">Chichen Itza - <span class="text-red-600">Me</span><span class="bg-white w-4 text-amber-950">xi</span><span class="text-green-950">co</span><br><br></p>
+        <p>
+            La estética de Chichén Itzá se distingue por su simetría matemática y su
+            monumentalidad geométrica, marcando un contraste con la integración más
+            orgánica de otros sitios prehispánicos. Su edificio más emblemático, El
+            Castillo (Templo de Kukulcán), funciona como un reloj astronómico esculpido,
+            cuya belleza reside en la precisión de sus proporciones (365 escalones, 9
+            niveles) y su orientación solar. Esta exactitud matemática alcanza su clímax
+            estético durante los equinoccios, cuando la luz y la sombra se unen para
+            dibujar la silueta descendente de la serpiente emplumada Kukulcán en la
+            escalinata. Este fenómeno convierte a la arquitectura en pura epifanía
+            cosmológica, donde la forma y la función se unen para rendir culto al
+            conocimiento.<br><br>
+            A diferencia de los sitios que permanecieron ocultos, Chichén Itzá nunca fue
+            completamente olvidada por los habitantes de la península de Yucatán, pero su
+            resurgimiento como icono mundial fue resultado de un intenso trabajo académico
+            y de restauración. Si bien la documentación formal que despertó el interés
+            global se remonta a exploradores como John Lloyd Stephens a mediados del siglo
+            XIX (década de 1840), la imagen limpia y majestuosa que conocemos hoy proviene
+            de las grandes excavaciones y restauraciones lideradas por el gobierno
+            mexicano y la Institución Carnegie de Washington que se consolidaron a
+            principios del siglo XX. Esta fase de "revelación moderna" descubrió la
+            paleta de piedra caliza de la zona, los relieves toltecas de guerreros y las
+            columnatas que, bajo el sol implacable del Yucatán, proyectan una estética de
+            poder, orden y conocimiento avanzado.<br><br>
+        </p>
+    <div class="w-full flex flex-wrap justify-center">
+        <figure class="diff aspect-16/9 w-1/2" tabindex="0">
+            <div class="diff-item-1" role="img" tabindex="0">
+                <img alt="chinen_itza_1892" src="https://upload.wikimedia.org/wikipedia/commons/d/dd/Castillo_Maler.jpg" />
+                <div class="text-primary grid place-content-center text-5xl font-black">
+                    1892
+                </div>
+            </div>
+            <div class="diff-item-2" role="img">
+                <img
+                        alt="chichen_itza_ahora"
+                        src="https://upload.wikimedia.org/wikipedia/commons/0/07/Zona_Arqueol%C3%B3gica_de_Chich%C3%A9n_Itz%C3%A1.jpg" />
+                <div class="text-secondary grid place-content-center text-5xl font-black">
+                    AHORA
+                </div>
+            </div>
+            <div class="diff-resizer"></div>
+        </figure>
+    </div>
+    </section>
+    <!--Machu Picchu-->
+    <section class="mb-100">
+        <p class="text-center text-5xl sm:text-8xl font-extrabold">Machu Pichu - Perú<br><br></p>
+            <p>
+            La estética de Machu Picchu se define por su magistral integración con el paisaje, donde la arquitectura no intenta dominar
+            la montaña, sino completarla en una armonía casi espiritual. Construida con granito blanco-grisáceo extraído del mismo entorno,
+            la ciudadela genera una continuidad visual perfecta en la que los muros parecen nacer directamente de la roca madre y se curvan
+            para seguir la topografía natural. Esta decisión de diseño logra que la intervención humana pierda su rigidez y se perciba como
+            una extensión orgánica de la geología andina, borrando los límites entre la obra del hombre y la naturaleza salvaje.<br><br>
+            Visualmente, el complejo destaca por su geometría depurada y el ritmo hipnótico de sus andenes o terrazas agrícolas, que suavizan
+            la vertiginosa verticalidad del abismo transformándolo en jardines escalonados. El uso recurrente de formas trapezoidales sólidas
+            y el fino pulido de los sillares en los templos crean un juego dinámico de luces y sombras que cambia con el movimiento del sol.
+            Este rigor geométrico, contrastado con el verde intenso de la selva alta y la neblina constante, dota al lugar de una atmósfera
+            de misticismo y de una belleza sublime que ha perdurado por siglos.<br><br>
+            </p>
+        <div class="w-full flex flex-wrap justify-center">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzVEpOu8iFWyYnZnUVYDmAwbejoqFKAfHIpI-dNNKXgMvgYyaOP4SNQ4QD2hIFZCpkiAAp1ExW6liFQzzqdPzeLKYjG1t8V2y9PfDZOgLewGLRPczkjJDd0xHFglZvs--6dmEoX=s680-w680-h510-rw" alt="Machu Picchu">
+        </div>
+    </section>
+    <!-- Gran Muralla China-->
+    <section class="mb-100 -m-10">
+        <div class="parallax-1 ">
+            <p class="absolute inset-x-0 bottom-1/2 transform translate-y-1/2 text-center text-7xl sm:text-8xl font-extrabold text-amber-300 drop-shadow-lg">Gran Muralla China</p>
+        </div>
+        <!--Content of first parallax -->
+        <div class="relative w-full h=40">
+            <button class="btn absolute w-30 inset-x-0 ml-145 mask mask-hexagon-10 bg-red-700 border-yellow-300 text-white text-lg border-5" onclick="china1.showModal()">1</button>
+            <dialog id="china1" class="modal">
+                <div class="modal-box absolute w-11/12">
+                    <form method="dialog">
+                        <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+                    </form>
+                    <h3 class="text-lg font-bold">Estetica</h3>
+                    <p class="py-4">La estética de la Gran Muralla China reside en su
+                        impresionante sinuosidad y en su capacidad para dibujar una línea
+                        continua sobre la indómita geografía asiática, asemejándose a un
+                        inmenso dragón de piedra que descansa sobre las crestas de las
+                        montañas. A diferencia de la arquitectura estática, su belleza es
+                        cinética y lineal; la estructura sube y baja siguiendo fielmente los
+                        contornos más difíciles del terreno, desafiando pendientes verticales
+                        y fusionándose con el paisaje. Esta decisión de construir sobre las
+                        aristas de los cerros no solo obedecía a una estrategia defensiva,
+                        sino que visualmente creó una simbiosis entre la obra humana y el
+                        horizonte, permitiendo que la muralla se perciba como una columna
+                        vertebral que ondula armoniosamente a través de bosques, desiertos y
+                        cumbres.</p>
+                </div>
+                <form method="dialog" class="modal-backdrop">
+                    <button>close</button>
+                </form>
+            </dialog>
+                <button class="btn btn absolute w-30 inset-x-0 top-40 ml-145 mask mask-hexagon-10 bg-red-700 border-yellow-300 text-white text-lg border-5" onclick="china2.showModal()">2</button>
+                <dialog id="china2" class="modal">
+                    <div class="modal-box absolute w-11/12">
+                        <form method="dialog">
+                            <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+                        </form>
+                        <h3 class="text-lg font-bold">Composición</h3>
+                        <p class="py-4 ">Desde el punto de vista compositivo, la muralla
+                            impone un ritmo visual hipnótico gracias a la repetición
+                            constante de sus torres de vigilancia, que actúan como hitos o
+                            pausas en una narrativa de mampostería que parece extenderse
+                            hacia el infinito. La textura de sus ladrillos grises y tierra
+                            apisonada posee una cualidad camaleónica, absorbiendo la luz y
+                            los colores de las estaciones: se vuelve dorada con la vegetación
+                            otoñal, austera en la aridez del invierno y brillante bajo la
+                            nieve. Esta monumental "cicatriz" arquit ectónica reordena el
+                            caos de la naturaleza salvaje, proyectando una imagen de solidez,
+                            perseverancia y escala inabarcable que sobrecoge al observador
+                            por su magnitud visual..</p>
+                    </div>
+                    <form method="dialog" class="modal-backdrop">
+                        <button>close</button>
+                    </form>
+            </dialog>
+        </div>
+        <div class="parallax-2"></div>
+    </section>
+    <!-- Taj Mahal -->
+    <section class="mb-100 ">
+        <p class="text-center text-5xl sm:text-8xl font-extrabold">Taj Mahal - India<br><br></p>
+        <p>
+            La estética del Taj Mahal es la cúspide de la simetría y la armonía visual islámica-mogol, concebido como una representación arquitectónica del paraíso en la Tierra. Su belleza reside en la pureza de sus líneas y en el uso inigualable del mármol blanco de Makrana, cuya superficie traslúcida parece absorber la luz, cambiando de tonalidad desde un rosa pálido al amanecer, pasando por un blanco radiante al mediodía, hasta un dorado suave al atardecer. La disposición perfectamente balanceada de los cuatro minaretes y la cúpula central, junto con el estanque reflectante principal, duplica la majestuosidad de la estructura, creando una imagen etérea y flotante que subraya la perfección geométrica y el propósito de su creación por el emperador Shah Jahan en el siglo XVII como mausoleo para su esposa, Mumtaz Mahal.<br><br>
+            Más allá de su imponente macroestructura, la experiencia estética del Taj Mahal se completa con la exquisita artesanía del detalle. El mármol no es liso; está profusamente decorado con la técnica del pietra dura, que consiste en incrustar miles de piedras semipreciosas (lapislázuli, jade, cristal) para formar intrincados diseños florales y geométricos. Este microdetalle contrasta con la escala monumental del edificio, invitando a una contemplación íntima. Además, la caligrafía árabe grabada en sus arcos añade una dimensión textual y espiritual, consolidando el conjunto como el monumento definitivo a la belleza, la memoria y el balance absoluto, donde cada elemento visual contribuye a una sensación de serenidad y perfección.<br><br>
+        </p>
+        <div class="w-full flex flex-wrap justify-center">
+            <img src="data:image/jpeg;base64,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" alt="Taj Mahal">
+        </div>
+    </section>
+    <!-- Cristo Redentor-->
+    <section  class="mb-100">
+        <p class="text-center text-5xl sm:text-8xl font-extrabold">Cristo Redentor - Brasil<br><br></p>
+        <p>
+            La estética del Cristo Redentor reside en la combinación sublime de la arquitectura religiosa con el paisaje natural de una belleza incomparable. El monumento, encumbrado a 710 metros sobre el nivel del mar en la cima del Cerro del Corcovado, se impone a través de su poderosa verticalidad y su gesto de acogida, con los brazos abiertos que abarcan la inmensidad de Río de Janeiro. Esta pose no solo posee un profundo simbolismo de paz y protección, sino que también genera una silueta visual inconfundible que se ha convertido en el principal icono de la ciudad. El desafío de su ubicación logra que la figura, al ser observada desde la distancia o el mar, parezca flotar entre el cielo y la tierra.<br>br>
+            Desde el punto de vista material, la estructura interna de hormigón reforzado está revestida por un intrincado mosaico de esteatita (piedra jabón) de tonos claros, un material elegido por su durabilidad y su capacidad de reflejar la luz. Este revestimiento de pequeños triángulos suaviza la rigidez del concreto y le da un aspecto orgánico y brillante que interactúa de forma dinámica con la luz solar y la humedad de la selva circundante. Al caer la noche, una iluminación estratégicamente dispuesta resalta su forma pura contra el oscuro cielo, enfatizando su papel como faro de fe y eje visual del paisaje carioca.<br><br>
+        </p>
+        <div class="w-full flex flex-wrap justify-center">
+            <img src="" alt="Cristo Redentor">
+        </div>
+    </section>
+    <!-- Coliseo -->
+    <section  class="mb-100">
+        <p class="text-center text-5xl sm:text-8xl font-extrabold">Coliseo Romano - Italia<br><br></p>
+        <p>
+            La estética del Coliseo Romano (Anfiteatro Flavio) es la de la majestuosidad monumental y el orden geométrico, cualidades fundamentales de la arquitectura imperial romana. Construido en una gigantesca forma elíptica, su belleza reside en el ritmo implacable de sus arquerías que se repiten a lo largo de cuatro pisos, creando una cuadrícula visual que impone una sensación de solidez y escala imbatibles. Los romanos aplicaron con maestría la superposición de los órdenes clásicos (dórico en la base, jónico en el segundo nivel y corintio en el tercero), confiriendo a la fachada una jerarquía visual que asciende en ligereza hacia el cielo, un diseño que sigue siendo la matriz de los estadios modernos.<br><br>
+            Si bien el edificio original estaba revestido en mármol blanco, su estética actual es la de una ruina noble, marcada por las cicatrices del tiempo y la expoliación. Hoy, el color ocre y terroso de la toba y el travertino expuesto domina la escena, ofreciendo una textura rugosa que evoca una profunda sensación histórica y dramática. El Coliseo no solo es impresionante por su tamaño, sino por la perfecta ingeniería de sus 80 entradas y sus pasillos internos, que sugieren un orden funcional magistral, proyectando una imagen de poder y eficiencia que trasciende el paso de los siglos.<br><br>
+        </p>
+        <div class="w-full flex flex-wrap justify-center">
+            <img src="https://tecnne.com/wp-content/uploads/2023/10/coliseo-romano-copyyana-marudova.jpg" alt="Coliseo">
+        </div>
+    </section>
+    <!-- Petra -->
+    <section  class="mb-100">
+        <p class="text-center text-5xl sm:text-8xl font-extrabold">Petra - Jordania<br><br></p>
+        <p>
+            La estética de Petra, la "Ciudad Rosa" de los nabateos, es radicalmente distinta a la arquitectura tradicional, pues se basa en la excavación y la sustracción en lugar de la construcción. Su belleza reside en la perfecta integración de sus fachadas monumentales con el arenisca circundante, creando una arquitectura que emerge y se funde con la montaña. La paleta cromática del sitio es su rasgo definitorio: una sinfonía de tonos rojizos, rosados, dorados y ocres que cambian de intensidad constantemente con el movimiento del sol, lo que le confiere una cualidad orgánica y vibrante.<br><br>
+            El elemento más dramático de la experiencia estética es el viaje a través del Siq, el estrecho cañón de acceso, que funciona como un umbral teatral. Tras una caminata oscura entre paredes de roca, la visión se abre abruptamente para revelar el tesoro (Al-Khazneh), cuya fachada helenística (columnas y tímpanos) contrasta fuertemente con la textura rugosa del cañón. Esta combinación de la delicada talla ornamental con la masividad geológica de la montaña circundante subraya una estética de contraste, misterio y una habilidad escultórica sin igual en el mundo antiguo.<br><br>
+        </p>
+        <div class="w-full flex flex-wrap justify-center">
+            <img src="https://farm3.staticflickr.com/2106/5748356313_e3d389c8d4_z.jpg" alt="Petra">
+        </div>
+    </section>
+    </div>
+    </div>
+    </main>
+    <div class="flex flex-col items-center p-2 mb-20">
+    <div class="tooltip">
+        <div class="tooltip-content">
+            <div class="animate-bounce text-orange-400 -rotate-10 px-3 text-xl font-black">🎉A CELEBRAR🎉</div>
+        </div>
+        <button class="btn-sound w-20 mx-auto block py-2 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition duration-150 shadow-lg " onclick="startConfettiAnimation()">EL FIN</button>
+    </div>
+    </div>
+
+    <script src="./Mara-Script.js"></script>
+
+    <!-- Footer -->
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+        <aside>
+            <!-- logo -->
+            <svg width="50" height="50" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd"
+                 clip-rule="evenodd" class="fill-current">
+                <path
+                        d="M22.672 15.226l-2.432.811.841 2.515c.33 1.019-.209 2.127-1.23 2.456-1.15.325-2.148-.321-2.463-1.226l-.84-2.518-5.013 1.677.84 2.517c.391 1.203-.434 2.542-1.831 2.542-.88 0-1.601-.564-1.86-1.314l-.842-2.516-2.431.809c-1.135.328-2.145-.317-2.463-1.229-.329-1.018.211-2.127 1.231-2.456l2.432-.809-1.621-4.823-2.432.808c-1.355.384-2.558-.59-2.558-1.839 0-.817.509-1.582 1.327-1.846l2.433-.809-.842-2.515c-.33-1.02.211-2.129 1.232-2.458 1.02-.329 2.13.209 2.461 1.229l.842 2.515 5.011-1.677-.839-2.517c-.403-1.238.484-2.553 1.843-2.553.819 0 1.585.509 1.85 1.326l.841 2.517 2.431-.81c1.02-.33 2.131.211 2.461 1.229.332 1.018-.21 2.126-1.23 2.456l-2.433.809 1.622 4.823 2.433-.809c1.242-.401 2.557.484 2.557 1.838 0 .819-.51 1.583-1.328 1.847m-8.992-6.428l-5.01 1.675 1.619 4.828 5.011-1.674-1.62-4.829z">
+                </path>
+            </svg>
+            <!-- texto descriptivo -->
+            <p class="footer-title">
+                Artium Repository Community
+                <br />
+                Arte con interes social
+            </p>
+        </aside>
+    </footer>
+</body>
+</html>
