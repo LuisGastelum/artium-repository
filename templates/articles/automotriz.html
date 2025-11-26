@@ -3,127 +3,266 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exhibición de Museo: Fotografía Automotriz del Siglo XIX</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #f4f4f4;
-      margin: 0;
-      padding: 0;
-      color: #333;
-    }
-
-    header {
-      background-color: #111;
-      color: #fff;
-      padding: 40px 20px;
-      text-align: center;
-    }
-
-    .section {
-      padding: 40px 20px;
-      max-width: 1000px;
-      margin: auto;
-      background-color: #fff;
-      margin-top: 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-
-    h2 {
-      border-bottom: 2px solid #ccc;
-      padding-bottom: 10px;
-    }
-
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      margin-top: 20px;
-    }
-
-    .gallery img {
-      width: 100%;
-      height: auto;
-      border-radius: 5px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #111;
-      color: #fff;
-      margin-top: 40px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artium</title>
+  <!-- daisyui & tailwind-->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Themes -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
 </head>
 
 <body>
-  <header>
-    <h1>Exhibición de Museo: Fotografía Automotriz del Siglo XIX</h1>
-    <p>Una mirada histórica a los primeros registros visuales del automóvil.</p>
-  </header>
-
-  <section class="section">
-    <h2>Introducción</h2>
-    <p>
-      La fotografía automotriz del siglo XIX capturó los albores de la movilidad moderna. A través de estas imágenes, es
-      posible apreciar
-      la evolución temprana de los vehículos y su impacto en la sociedad industrializada.
-    </p>
-  </section>
-
-  <section class="section">
-    <h2>Los Primeros Vehículos</h2>
-    <p>
-      Durante la segunda mitad del siglo XIX, inventores europeos comenzaron a diseñar los primeros vehículos
-      autopropulsados. Estas
-      fotografías representan algunos de los prototipos pioneros.
-    </p>
-    <div class="gallery">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Benz-Patent-Motorwagen-1886.jpg"
-        alt="Benz Patent-Motorwagen 1886">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/De_Dion-Bouton_tricycle.jpg"
-        alt="Triciclo de De Dion-Bouton">
+  <!-- Nav -->
+  <nav class="navbar bg bg-base-100 shadow-sm">
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+          </svg>
+        </div>
+        <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+          <li><a href="{{ url_for('index') }}">Homepage</a></li>
+          <li><a href="{{ url_for('sugerencias') }}">Sugerencias</a></li>
+          <li><a href="{{ url_for('aboutUs') }}">About us</a></li>
+        </ul>
+      </div>
     </div>
-  </section>
-
-  <section class="section">
-    <h2>Fotografía Documental de la Época</h2>
-    <p>
-      Los fotógrafos de finales del siglo XIX documentaron vehículos experimentales, competiciones tempranas y
-      demostraciones públicas.
-      Estas imágenes reflejan el entusiasmo y curiosidad que despertaron las primeras máquinas automotrices.
-    </p>
-    <div class="gallery">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/La_Marquise_1884.jpg"
-        alt="Vehículo La Marquise 1884">
-      <img
-        src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Am%C3%A9d%C3%A9e_Boll%C3%A9e_L%27Ob%C3%A9issante_1875.jpg"
-        alt="L'Obéissante 1875">
+    <div class="navbar-center">
+      <a href="{{ url_for('index') }}" class="btn btn-ghost text-xl">Artium</a>
     </div>
-  </section>
-
-  <section class="section">
-    <h2>El Auge del Interés Público</h2>
-    <p>
-      El automóvil no solo era una innovación tecnológica, sino también un símbolo de progreso. La fotografía ayudó a
-      difundir su
-      presencia y a consolidar su importancia en la cultura emergente de la modernización.
-    </p>
-    <div class="gallery">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/1894Paris-Rouen.jpg" alt="Carrera París-Rouen 1894">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Bertha_Benz_with_two_sons.jpg"
-        alt="Bertha Benz y sus hijos">
+    <div class="navbar-end">
     </div>
-  </section>
-
-  <footer>
-    <p>Exhibición histórica creada para fines educativos.</p>
+  </nav>
+  <main class="flex flex-col gap-5">
+    <!-- Hero -->
+    <section>
+      <div class="hero min-h-screen"
+        style="background-image: url({{ url_for('static',filename='auto/autoHero.jpeg') }});">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-neutral-content text-center">
+          <div class="max-w-md">
+            <h1 class="mb-5 text-5xl font-bold">Fotografia Automotriz del siglo XIX</h1>
+            <p class="mb-5">
+              Una mirada historica a los primeros registros visuales del automovilismo
+            </p>
+            <a href="{{ url_for('expoAutomotriz') }}"><button class="btn ">Iniciar</button></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <!-- Content -->
+    <section id="contentStart">
+      <div class="flex flex-col md:flex-row bg-base-200">
+        <div class="card bg-base-100 md:w-200 shadow-md">
+          <figure class="px-4 pt-4">
+            <img src="https://cdn.rmsothebys.com/2/d/a/1/a/3/2da1a30894714727f35978c279f84c2e57274d29.webp" alt=""
+              class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>Benz Patent-Motorwagen (1886)</p>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="hero bg-base-200">
+          <div class="hero-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-3xl font-bold">Introducción</h1>
+              <p class="py-6 text-xl">
+                La fotografía automotriz del
+                siglo XIX capturó los albores
+                de la movilidad moderna a través de
+                estas imágenes, es posible apreciar
+                la evolución temprana de los vehículos
+                y su impacto en la sociedad industrializada.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="card bg-base-100 md:w-200 shadow-md">
+          <figure class="px-4 pt-4">
+            <img src="{{ url_for('static',filename='auto/fordBus.jpg') }}" alt="'Bajo la ola de Kanagawa' por Hokusai"
+              class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>Ford modelo TT siendo usado como Autobus</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <section>
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="hero bg-base-200 basis-1/2">
+          <div class="hero-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-3xl font-bold">Movilidad para el mundo moderno</h1>
+              <p class="py-6 text-xl">
+                La fotografía y la ilustración de finales del siglo XIX y principios del XX capturaron un cambio
+                monumental: el paso de la tracción animal a la movilidad motorizada. En sus inicios, las imágenes
+                reflejaban una fascinación casi de ciencia ficción; el automóvil era un artilugio exclusivo, veloz y a
+                menudo peligroso, que se abría paso en calles de tierra y senderos rurales. Las ilustraciones en
+                revistas y periódicos glorificaban la máquina, presentándola como el epítome del progreso, mientras que
+                las fotografías documentaban los primeros rallys y los tímidos comienzos de la infraestructura vial
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="card bg-base-100 md:w-200 shadow-md basis-1/2">
+          <figure class="px-4 pt-4">
+            <img src="{{ url_for('static',filename='auto/benzTri.jpg') }}" alt="" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>Triciclo Benz (1886) con Karl Benz al volante</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider"></div>
+    <div class="divider "></div>
+    <section>
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="card bg-base-100 md:w-200 shadow-md basis-1/2">
+          <figure class="px-4 pt-4">
+            <img src="{{ url_for('static',filename='auto/modelt.jpg') }}" alt="" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>"Calidad de alto costo en un auto de bajo costo" - Anuncio de Ford (1908)</p>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="hero bg-base-200 basis-1/2">
+          <div class="hero-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-3xl font-bold">Más que solo el Modelo T</h1>
+              <p class="py-6 text-xl">
+                Si bien el Ford Modelo T (1908) simbolizó la producción en masa y la democratización del automóvil, la
+                documentación visual temprana revela una rica diversidad de diseños y usos que existieron antes y
+                después. La fotografía atestigua la experimentación con vehículos eléctricos, de vapor y con diseños
+                extravagantes para la élite. Las ilustraciones publicitarias jugaron un papel clave, creando identidades
+                de marca distintas para competidores como Cadillac, Packard y Duesenberg, vendiendo lujo, potencia o
+                excentricidad, en lugar de solo transporte.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider "></div>
+    <section>
+      <div class="flex flex-col">
+        <div class="text-center max-w">
+        </div>
+        <div class="flex flex-col md:flex-row gap-5">
+          <div class="card bg-base-100 md:w-200 shadow-md basis-1/3">
+            <figure class="px-4 pt-4">
+              <img src="{{ url_for('static',filename='auto/cadillac1903.webp') }}" alt="" class="rounded-xl" />
+            </figure>
+            <div class="card-body items-center text-center">
+              <p>Cadillac modelo 1903</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 md:w-200 shadow-md basis-1/3">
+            <figure class="px-4 pt-4">
+              <img src="{{ url_for('static',filename='auto/duesenberg.jpg') }}" alt="" class="rounded-xl" />
+            </figure>
+            <div class="card-body items-center text-center">
+              <p>Duesenberg II (producción de 1980 como replica)</p>
+            </div>
+          </div>
+          <div class="card bg-base-100 md:w-200 shadow-md basis-1/3">
+            <figure class="px-4 pt-4">
+              <img src="{{ url_for('static',filename='auto/packard1916.jpg') }}" alt="" class="rounded-xl" />
+            </figure>
+            <div class="card-body items-center text-center">
+              <p>Packard Twin Six Touring (1916)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider "></div>
+    <section>
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="hero bg-base-200 basis-1/2">
+          <div class="hero-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-3xl font-bold">Ciudades en Cambio</h1>
+              <p class="py-6 text-xl">
+                La irrupción del automóvil transformó radicalmente el paisaje urbano, un fenómeno minuciosamente
+                registrado por la cámara y el lápiz. Las fotografías de la época son testimonios de calles abarrotadas,
+                donde coexisten carruajes, tranvías y los primeros vehículos motorizados, mostrando la caótica
+                transición. La ilustración, por otro lado, se centró en la promesa del futuro: proyectos de amplias
+                avenidas, garajes de varios pisos y una nueva arquitectura pensada para la velocidad. La necesidad de
+                aparcamiento y las congestiones vehiculares tempranas se convirtieron en temas recurrentes en las
+                imágenes urbanas.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="card bg-base-100 md:w-200 shadow-md basis-1/2">
+          <figure class="px-4 pt-4">
+            <img src="{{ url_for('static',filename='auto/traffic.jpg') }}" alt="" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>Congestión de trafico en Tottenham Court circa 1890</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider "></div>
+    <section>
+      <div class="flex flex-col md:flex-row gap-4">
+        <div class="card bg-base-100 md:w-200 shadow-md basis-1/2">
+          <figure class="px-4 pt-4">
+            <img src="{{ url_for('static',filename='auto/hotelCar.jpg') }}" alt="" class="rounded-xl" />
+          </figure>
+          <div class="card-body items-center text-center">
+            <p>Autobus "Landauer" creado por Karl Benz circa 1895 </p>
+          </div>
+        </div>
+        <div class="divider lg:divider-horizontal"></div>
+        <div class="hero bg-base-200 basis-1/2">
+          <div class="hero-content text-center">
+            <div class="max-w-md">
+              <h1 class="text-3xl font-bold">Conclusión</h1>
+              <p class="py-6 text-xl">
+                La historia temprana del automóvil es una narrativa de transformación radical, capturada fielmente por
+                la lente y el pincel. Desde la ambición de una Movilidad para el Mundo Moderno hasta la reestructuración
+                de las Ciudades en Cambio, cada fotografía e ilustración ofrece una ventana a la forma en que la
+                sociedad asimiló esta nueva tecnología. Al examinar este legado visual, entendemos que el impacto fue
+                Más que solo el Modelo T; fue un rediseño completo de la vida cotidiana, la industria y el paisaje.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="divider "></div>
+  </main>
+  <!-- Footer -->
+  <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+    <aside>
+      <!-- logo -->
+      <svg width="50" height="50" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd"
+        clip-rule="evenodd" class="fill-current">
+        <path
+          d="M22.672 15.226l-2.432.811.841 2.515c.33 1.019-.209 2.127-1.23 2.456-1.15.325-2.148-.321-2.463-1.226l-.84-2.518-5.013 1.677.84 2.517c.391 1.203-.434 2.542-1.831 2.542-.88 0-1.601-.564-1.86-1.314l-.842-2.516-2.431.809c-1.135.328-2.145-.317-2.463-1.229-.329-1.018.211-2.127 1.231-2.456l2.432-.809-1.621-4.823-2.432.808c-1.355.384-2.558-.59-2.558-1.839 0-.817.509-1.582 1.327-1.846l2.433-.809-.842-2.515c-.33-1.02.211-2.129 1.232-2.458 1.02-.329 2.13.209 2.461 1.229l.842 2.515 5.011-1.677-.839-2.517c-.403-1.238.484-2.553 1.843-2.553.819 0 1.585.509 1.85 1.326l.841 2.517 2.431-.81c1.02-.33 2.131.211 2.461 1.229.332 1.018-.21 2.126-1.23 2.456l-2.433.809 1.622 4.823 2.433-.809c1.242-.401 2.557.484 2.557 1.838 0 .819-.51 1.583-1.328 1.847m-8.992-6.428l-5.01 1.675 1.619 4.828 5.011-1.674-1.62-4.829z">
+        </path>
+      </svg>
+      <!-- texto descriptivo -->
+      <p class="footer-title">
+        Artium Repository Community
+        <br />
+        Arte con interes social
+      </p>
+    </aside>
   </footer>
-
 </body>
 
 </html>

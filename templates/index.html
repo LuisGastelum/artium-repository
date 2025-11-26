@@ -42,7 +42,6 @@
   <!-- Themes -->
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/simple-lightbox.min.css') }}" />
-  <script src="{{ url_for('static', filename='js/simple-lightbox.min.js') }}"></script>
 </head>
 
 <body>
@@ -133,12 +132,28 @@
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center">
           <div class="max-w-md">
-            <h1 class="mb-5 text-5xl font-bold">Tortura Atravez de la Historia</h1>
+            <h1 class="mb-5 text-5xl font-bold">Desde Roma hasta Guantanamo: Tortura Atravez de la Historia</h1>
             <p class="mb-5">
               Explorando la practica mas Atroz de la Humanidad
             </p>
             <a href="{{ url_for('expoTorture') }}"><button class="btn ">Iniciar</button></a>
-            <!-- <a href=""><button class="btn ">Siguiente</button></a> -->
+            <a href="#4"><button class="btn ">Siguiente</button></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="4">
+      <div class="hero min-h-screen"
+        style="background-image: url({{ url_for('static',filename='auto/autoHero.jpeg') }});">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-neutral-content text-center">
+          <div class="max-w-md">
+            <h1 class="mb-5 text-5xl font-bold">Fotografia Automotriz del siglo XIX</h1>
+            <p class="mb-5">
+              Una mirada historica a los primeros registros visuales del automovilismo
+            </p>
+            <a href="{{ url_for('expoAutomotriz') }}"><button class="btn ">Iniciar</button></a>
+            <!-- <a href="#4"><button class="btn ">Siguiente</button></a> -->
           </div>
         </div>
       </div>
