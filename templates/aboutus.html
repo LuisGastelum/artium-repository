@@ -27,14 +27,14 @@
         </div>
         <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
           <li><a href="{{ url_for('index') }}">Homepage</a></li>
-          <li><a>Sugerencias</a></li>
+          <li><a href="{{ url_for('sugerencias') }}">Sugerencias</a></li>
           <li><a href="{{ url_for('aboutUs') }}">About us</a></li>
         </ul>
       </div>
       <input type="checkbox" value="halloween" class="toggle theme-controller" />
     </div>
     <div class="navbar-center">
-      <a class="btn btn-ghost text-xl">Artium</a>
+      <a href="{{ url_for('index') }}" class="btn btn-ghost text-xl">Artium</a>
     </div>
     <div class="navbar-end">
     </div>
@@ -42,8 +42,8 @@
   <!--MAIN-->
   <!-- Titulo Principal-->
   <div class="w-full text-center mt-6 mb-4">
-    <p class="underline decoration-wavy decoration-3 font-black text-2xl">
-      ACERCA DE NOSOTROS
+    <p class=" font-black text-2xl">
+      Miembros del Equipo
     </p>
   </div>
   <div class="w-full flex flex-wrap justify-center gap-10 px-4">
@@ -55,7 +55,7 @@
         <!-- borrar todo el apartado de clase a FIGURE  si se quita hover 3D-->
         <figure class="mask mask-circle w-full max-w-xs object-cover mx-auto">
           <img class="mask mask-circle w-full max-w-xs object-cover mx-auto"
-            src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="3D card" />
+            src="{{ url_for('static',filename='aboutus/indy.jpg') }}" alt="3D card" />
         </figure>
         <!-- borrar los divs si se va a quitar la funcion de 3D -->
         <div></div>
@@ -72,17 +72,18 @@
       </div>
       <div class="card-body">
         <h5 class="card-title">
-          Nombre
-          <div class="badge badge-warning">Puesto</div>
+          German Gallardo Avilez
+          <div class="badge badge-warning">Escritor / Frontend </div>
         </h5>
         <span class="font-italic text-lg text-primary">
-          "Cita con un comentario sobre el proyecto y/o su participación".
+          "El arte debe ser de libre acceso al publico, es parte de su derecho a la cultura."
         </span>
       </div>
       <div class="card-actions justify-end">
-        <div class="badge badge-outline">Correo: </div>
-        <div class="badge badge-outline">Instagram: </div>
-        <div class="badge badge-outline">Linkedin: </div>
+        <a href="https://www.linkedin.com/in/germán-gallardo-55898a306">
+          <div class="badge badge-outline">Linkedin</div>
+        </a>
+
       </div>
     </div>
     <div class="card bg-base-200 w-220 shadow-lg shadow-bg-300/80 rounded p-4 mb-3">
@@ -91,7 +92,7 @@
         <!-- borrar todo el apartado de clase a FIGURE  si se quita hover 3D-->
         <figure class="mask mask-circle w-full max-w-xs object-cover mx-auto">
           <img class="mask mask-circle w-full max-w-xs object-cover mx-auto"
-            src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="3D card" />
+            src="{{ url_for('static',filename='aboutus/josa.jpg') }}" alt="3D card" />
         </figure>
         <!-- borrar los divs si se va a quitar la funcion de 3D -->
         <div></div>
@@ -108,8 +109,8 @@
       </div>
       <div class="card-body">
         <h5 class="card-title">
-          Nombre
-          <div class="badge badge-warning">Puesto</div>
+          Josafat Ibarra
+          <div class="badge badge-warning">Escritor / Product Owner</div>
         </h5>
         <span class="font-italic text-lg text-primary">
           "Cita con un comentario sobre el proyecto y/o su participación".
@@ -145,8 +146,8 @@
       </div>
       <div class="card-body">
         <h5 class="card-title">
-          Nombre
-          <div class="badge badge-warning">Puesto</div>
+          Luis Andres
+          <div class="badge badge-warning">Escritor / Frontend</div>
         </h5>
         <span class="font-italic text-lg text-primary">
           "Cita con un comentario sobre el proyecto y/o su participación".
@@ -181,8 +182,8 @@
       </div>
       <div class="card-body">
         <h5 class="card-title">
-          Nombre
-          <div class="badge badge-warning">Puesto</div>
+          Santiago
+          <div class="badge badge-warning">Backend</div>
         </h5>
         <span class="font-italic text-lg text-primary">
           "Cita con un comentario sobre el proyecto y/o su participación".
@@ -217,8 +218,8 @@
       </div>
       <div class="card-body">
         <h5 class="card-title">
-          Nombre
-          <div class="badge badge-warning">Puesto</div>
+          Alonso Contreras
+          <div class="badge badge-warning">Escritor/Scrum Master</div>
         </h5>
         <span class="font-italic text-lg text-primary">
           "Cita con un comentario sobre el proyecto y/o su participación".
